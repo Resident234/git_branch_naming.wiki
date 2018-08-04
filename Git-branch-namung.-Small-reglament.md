@@ -1,4 +1,4 @@
-Именование веток:
+# branchs naming
 Избавляемся от связывающих слов, например, to, from, in, for
 
 Имя ветки составляется по следующему принципу : 
@@ -8,17 +8,7 @@
 
 Если модуль или компонент равен разделу или странице, то этот блок [раздел или страница]_[компонент или модуль] сокращается до одного.
 
-Пример текста коммита : 
 
-NewsComponent 'Добавил болванку комплексного компонента'
-
-NewsComponent 'Реализовал страницу списка'
-
-NewsComponent 'Переделал роутер и обновил urlrewrite'
-
-NewsModule 'реализовал хранилище настроек'
-
-NewsAgents 'Сделал автооповещение'
 
 
 Выделение сущностей: компонент, модуль, агент, библиотека, класс, служебный скрипт
@@ -37,6 +27,16 @@ NewsAgents 'Сделал автооповещение'
 
 
 Примеры именования веток : 
+feature/widget_gismeteo
+bugfix/import_employees_from_mssql
+change/kill_bp_dublicates
+change/return_list_commands_button_in_chat
+change/sitemap_menu
+feature/added_legal_entity_field_to_create_bp_form
+feature/added_options_to_bp_filter
+feature/approve_reject_buttons_in_row_personal_bizproc
+feature/bp_create_form_in_popup_window
+
 
 1) Задача: запилить кнопку повтора заявки для БП "Запрос в службы" на странице "Мои процессы"
 
@@ -62,4 +62,16 @@ NewsAgents 'Сделал автооповещение'
 
 Действие: Добавляем кнопку. (Add)
 
- 
+
+# commits naming
+Пример текста коммита : 
+
+NewsComponent 'Добавил болванку комплексного компонента'
+
+NewsComponent 'Реализовал страницу списка'
+
+NewsComponent 'Переделал роутер и обновил urlrewrite'
+
+NewsModule 'реализовал хранилище настроек'
+
+NewsAgents 'Сделал автооповещение'
