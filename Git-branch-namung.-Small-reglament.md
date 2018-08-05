@@ -40,6 +40,7 @@
 
 Действие: Добавляем кнопку. (Add)
 
-Имя ветки: feature/bp_request_to_services__company_personal_processes__list_users_processes__request_repeat_button__add (если название ветки получается слишком многословным, то значения некоторых типов сущностей можно опускать при условии, что полнота смысловой нагрузки будет поддерживаться значением другого типа сущности, например, в этот фрагмент company_personal_processes__list_users_processes можно сократить до company_personal_processes)
+**Имя ветки:** feature/bp_request_to_services__company_personal_processes__list_users_processes__request_repeat_button__add (если название ветки получается слишком многословным, то значения некоторых типов сущностей можно опускать при условии, что полнота смысловой нагрузки будет поддерживаться значением другого типа сущности, например, в этот фрагмент company_personal_processes__list_users_processes можно сократить до company_personal_processes)
 
-Текст коммита: feature/bp_request_to_services__company_personal_processes__list_users_processes__request_repeat_button__add || БП "Запрос в службы" | Раздел "Мои процессы" /company/personal/processes/ | list.users.processes | Кнопка повтора заявки | Изменения перенесены из main.ui.grid в мутатор lists.user.processes, теперь просто дополняются данные, подаваемые на вход main.ui.grid || https://inside.notamedia.ru/company/personal/user/2889/tasks/task/view/72879/
+**Текст коммита:**
+feature/bp_request_to_services__company_personal_processes__list_users_processes__request_repeat_button__add || БП "Запрос в службы" | Раздел "Мои процессы" /company/personal/processes/ | list.users.processes | Кнопка повтора заявки | Изменения перенесены из main.ui.grid в мутатор lists.user.processes, теперь просто дополняются данные, подаваемые на вход main.ui.grid || https://inside.notamedia.ru/company/personal/user/2889/tasks/task/view/72879/
